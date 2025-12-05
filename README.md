@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Mufik or Jacob by my real name and i use github to <br>host my site https://www.muf1k.github.io.<br>I like F1 and Sonic <br>I'm born in Czechia , live in Czechia.
+I'm Mufik and i use github to <br>host my site https://www.muf1k.github.io.<br>I like F1 and Sonic <br>I'm born in Czechia , live in Czechia.
 
 
 ## 🌐 Socials:
